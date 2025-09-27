@@ -32,64 +32,18 @@ O objetivo? **Unir praticidade, lazer e interação em um único lugar.**
 
 ---
 
-## 🎨 Protótipos de Tela
-
-Alguns exemplos de telas já modeladas para o sistema:  
-
-- Tela de Login / Cadastro  
-- Dashboard do Usuário  
-- Lista de Veículos Cadastrados  
-- Gerenciamento de Serviços  
-- Página de Eventos  
-
-> 🖼 Os protótipos completos estão na pasta **/prototipos** deste repositório.  
-
----
-
-## 📊 Modelagem do Sistema
-
-O desenvolvimento do Garage Club segue padrões acadêmicos e de mercado:  
-
-- **DER – Diagrama Entidade Relacionamento**  
-- **Dicionário de Dados**  
-- **Casos de Uso UML (Usuário logado / não logado)**  
-- **Diagrama de Classe**  
-
-> Todos os diagramas podem ser consultados em **/docs**.  
-
----
-
-## 🛠 Tecnologias Utilizadas
-
-- **Front-end Web:** React.js (HTML5, CSS3, JavaScript)  
-- **Mobile:** React Native + Expo  
-- **Back-end:** Node.js + PHP  
-- **Banco de Dados:** MySQL 8.0  
-- **Controle de Versão:** Git + GitHub  
-- **Infraestrutura:** AWS / Azure (Docker, escalabilidade em nuvem)  
-
----
-
-## 📅 Cronograma Acadêmico
-
-O projeto foi dividido em fases estratégicas:  
-
-1️⃣ **Planejamento e Requisitos** – Levantamento de funcionalidades e escopo.  
-2️⃣ **Modelagem** – Casos de uso, DER, dicionário de dados.  
-3️⃣ **Protótipos** – Modelagem visual e interação inicial.  
-4️⃣ **Desenvolvimento** – Implementação do sistema.  
-5️⃣ **Testes e Ajustes** – Garantia de qualidade.  
-6️⃣ **Implantação e Treinamento** – Preparação para usuários finais.  
-
-Tempo total estimado: **23 semanas (~6 meses)**.  
-
----
-
 ## 👥 Equipe
 
-- **Leonardo ("Major")** – Idealizador e Desenvolvedor Principal.  
-- **Orientação Acadêmica:** Professores do curso de Desenvolvimento de Sistemas.  
-- **Colaboradores Futuros:** Comunidade open-source e testers.  
+- **Jones Henrique Branco Sandri**  
+- **Leonardo Martins Brasilio** 
+- **Pedro Henrique Menezes Bernardo**
+
+  --
+  
+- **Orientação Acadêmica:**
+
+- Claudio Corredato
+- Carlos Eduardo  
 
 ---
 
@@ -98,10 +52,3 @@ Tempo total estimado: **23 semanas (~6 meses)**.
 Este projeto está sob a licença **MIT**.  
 Veja o arquivo [LICENSE](LICENSE) para mais detalhes.  
 
----
-
-## 🚀 Slogan
-
-✨ **Garage Club – Onde a paixão por carros e motos se encontra com a tecnologia.**
-
----
